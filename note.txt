@@ -11,8 +11,8 @@ code .
 git init 
 git remote add origin https://github.com/zazalo123zazalo/basic_python_68_1.git
 
-git config -- gloal user.name (ชื่อไฟล์เรา)
-git config -- gloal user.email 
+git config --global user.name (ชื่อไฟล์เรา)
+git config --global user.email 
 
 git add .
 git commit -m "(ใส่ว่างานเราทำอะไรแล้วถึงไหนเเล้ว)"
