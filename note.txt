@@ -1,0 +1,21 @@
+git clone https://github.com/zazalo123zazalo/basic_python_68_1.git
+
+cd name_folder เข้าไฟล์ตามด้วย(ชื่อไฟล์)
+cd ..(ออกมาดูไฟล์)
+ls
+ls - al
+pwd
+
+code .
+
+git init 
+git remote add origin https://github.com/zazalo123zazalo/basic_python_68_1.git
+
+git config -- gloal user.name (ชื่อไฟล์เรา)
+git config -- gloal user.email 
+
+git add .
+git commit -m "(ใส่ว่างานเราทำอะไรแล้วถึงไหนเเล้ว)"
+git push orgin main 
+
+git pull orgin main
